@@ -23,7 +23,7 @@ Anslutningssträngen till Azure ligger i `appsettings.Production.json`. Välj st
 
 Tabellerna migrerade till Azure med EF Core:
 
-![Tabellerna i Azure SQL](docs/azure-tables.png)
+<img src="docs/azure-tables.png" alt="Tabellerna i Azure SQL" width="450">
 
 ## Säkerhet
 
